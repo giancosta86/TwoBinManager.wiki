@@ -3,7 +3,7 @@ TwoBinManager is based on a modular kernel, supporting the installation of *new 
 
 ## Creating a plugin
 
-0. Set up a new Scala project, referencing [TwoBinKernel](https://github.com/giancosta86/TwoBinKernel) (in Maven terms, it should be a *provided* dependency)
+0. Set up a new Scala project, referencing [TwoBinManager-sdk](https://github.com/giancosta86/TwoBinManager-sdk) (in Maven terms, it should be a *provided* dependency)
 
 0. Create one or more extensions, by implementing, in one or more classes, the **AnalyticsProvider**, **ProblemGenerator** or **Importer** trait
 
